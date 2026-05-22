@@ -1,0 +1,21 @@
+CaseNumber,Subject,Status,Priority,CreatedDate,LastModifiedDate,Product__c,Team_Assigned__c,Issue_Category__c,Age_Days,Days_Since_Update
+10001,Sensor offline in kitchen,Open,P1,2026-05-10,2026-05-18,Sensor,L2,Sensor,9,1
+10002,WiFi connectivity issue,In Progress,P2,2026-05-12,2026-05-17,Network,L2,Network,7,2
+10003,Tablet not syncing data,Open,P2,2026-05-13,2026-05-15,Device,L3,Device,6,4
+10004,Reports missing for site,Closed,P3,2026-05-14,2026-05-18,Reporting,L1,Reporting,5,1
+10005,Sensor incorrect reading,Open,P2,2026-05-11,2026-05-14,Sensor,L2,Sensor,8,5
+10006,Network controller offline,Open,P1,2026-05-09,2026-05-16,Network,L3,Network,10,3
+10007,Tablet not displaying reports,In Progress,P3,2026-05-15,2026-05-18,Device,L1,Device,4,1
+10008,Report delayed generation,Open,P3,2026-05-14,2026-05-17,Reporting,L2,Reporting,5,2
+10009,Sensor not reporting data,Open,P1,2026-05-08,2026-05-12,Sensor,L3,Sensor,11,7
+10010,WiFi unstable in location,Closed,P3,2026-05-13,2026-05-18,Network,L1,Network,6,1
+10011,Device disconnected from system,Open,P2,2026-05-12,2026-05-16,Device,L2,Device,7,3
+10012,Reports not appearing on tablet,Open,P2,2026-05-11,2026-05-15,Reporting,L2,Reporting,8,4
+10013,Sensor calibration issue,In Progress,P3,2026-05-14,2026-05-17,Sensor,L2,Sensor,5,2
+10014,Intermittent network drops,Open,P2,2026-05-15,2026-05-17,Network,L3,Network,4,2
+10015,Tablet app crashing,Open,P2,2026-05-13,2026-05-16,Device,L3,Device,6,3
+10016,Report data mismatch,Open,P3,2026-05-10,2026-05-13,Reporting,L2,Reporting,9,6
+10017,Sensor battery failure,Open,P1,2026-05-09,2026-05-12,Sensor,L2,Sensor,10,7
+10018,Network latency issues,In Progress,P2,2026-05-12,2026-05-18,Network,L2,Network,7,1
+10019,Device failed to sync overnight,Open,P2,2026-05-14,2026-05-16,Device,L3,Device,5,3
+10020,Reports not generating for customer,Open,P1,2026-05-11,2026-05-17,Reporting,L3,Reporting,8,2
