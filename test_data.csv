@@ -1,21 +1,13 @@
 CaseNumber,Subject,Status,Priority,CreatedDate,LastModifiedDate,Product__c,Team_Assigned__c,Issue_Category__c
-10001,Sensor offline in kitchen,Open,P1,2026-05-10,2026-05-18,Sensor,L2,Sensor
-10002,WiFi connectivity issue,In Progress,P2,2026-05-12,2026-05-17,Network,L2,Network
-10003,Tablet not syncing data,Open,P2,2026-05-13,2026-05-15,Device,L3,Device
-10004,Reports missing for site,Closed,P3,2026-05-14,2026-05-18,Reporting,L1,Reporting
-10005,Sensor incorrect reading,Open,P2,2026-05-11,2026-05-14,Sensor,L2,Sensor
-10006,Network controller offline,Open,P1,2026-05-09,2026-05-16,Network,L3,Network
-10007,Tablet not displaying reports,In Progress,P3,2026-05-15,2026-05-18,Device,L1,Device
-10008,Report delayed generation,Open,P3,2026-05-14,2026-05-17,Reporting,L2,Reporting
-10009,Sensor not reporting data,Open,P1,2026-05-08,2026-05-12,Sensor,L3,Sensor
-10010,WiFi unstable in location,Closed,P3,2026-05-13,2026-05-18,Network,L1,Network
-10011,Device disconnected from system,Open,P2,2026-05-12,2026-05-16,Device,L2,Device
-10012,Reports not appearing on tablet,Open,P2,2026-05-11,2026-05-15,Reporting,L2,Reporting
-10013,Sensor calibration issue,In Progress,P3,2026-05-14,2026-05-17,Sensor,L2,Sensor
-10014,Intermittent network drops,Open,P2,2026-05-15,2026-05-17,Network,L3,Network
-10015,Tablet app crashing,Open,P2,2026-05-13,2026-05-16,Device,L3,Device
-10016,Report data mismatch,Open,P3,2026-05-10,2026-05-13,Reporting,L2,Reporting
-10017,Sensor battery failure,Open,P1,2026-05-09,2026-05-12,Sensor,L2,Sensor
-10018,Network latency issues,In Progress,P2,2026-05-12,2026-05-18,Network,L2,Network
-10019,Device failed to sync overnight,Open,P2,2026-05-14,2026-05-16,Device,L3,Device
-10020,Reports not generating for customer,Open,P1,2026-05-11,2026-05-17,Reporting,L3,Reporting
+239146,Push Notification App - Request to retrieve alerts Failed,On Hold,,2026-04-30 15:15,,Unknown,Daniel,Support
+241548,FC2 App Freezing/ av alarm not flashing,On Hold,,2026-05-26 15:07,,FC2,Development,Support
+240406,Alarm Logger,Paul G,,2026-05-14 14:44,,Alarm Logger,Paul G,Investigation
+242584,FC2 slow after update,On Hold,,2026-06-05 10:13,,FC2,Development,Support
+242867,Customer Reporting Sensor Count Discrepancies,PWC,,2026-06-08 16:59,,Sensors,PWC,Support
+246159,Print Field Query,PWC,,2026-07-08 11:04,,Printing,PWC,Support
+248272,Change control issue/complaint,On Hold,,2026-07-27 11:39,,Change Control,Paul G,Support
+250021,Daily overview report data query,On Hold,,2026-08-11 14:43,,Reporting,HF3,Reporting
+251219,Additional issues found at PQ,Adrian,,2026-08-20 14:44,,PQ,Adrian,Investigation
+251739,Audit KSG - Development requests,Mary,,2026-08-26 10:13,,Development,Mary,Investigation
+252029,Use by date Label issue,Escalated,,2026-08-28 10:21,,Labels,Development,Escalated
+252688,Humidity mapping,Open,,2026-09-03 15:12,,Sensors,,Support

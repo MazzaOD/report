@@ -16,7 +16,7 @@ def enrich_data(df):
 
     if 'LastModifiedDate' in df.columns:
         df['LastModifiedDate'] = df['LastModifiedDate'].astype(str)
-        df['LastModifiedDate'] = df['LastModifiedDate'].apply(lambda x: x.split()[0])
+        df['LastModifiedDate'] = df['LastModifiedDate'].fillna('').astype(str).apply(lambda x: x.split()[0] if x.strip() else '')
         df['LastModifiedDate'] = pd.to_datetime(df['LastModifiedDate'], errors='coerce')
         df['Days_Since_Update'] = (now - df['LastModifiedDate']).dt.days
     else:
